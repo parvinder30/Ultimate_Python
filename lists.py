@@ -27,7 +27,7 @@ l[2:5] = [100, 200, 300, 400]
 print(l)
 l[2:5] = [100]
 print(l)    # The length of the string will expand or shink based on the values on the left side
-            # But this flexibility does not exist when we provide a step in slicing. 
+# But this flexibility does not exist when we provide a step in slicing. 
 l = [12, 34, 45, 12, 13, 14, 46]
 l[2:4] = "abcdefghijkl"
 l[2:10] = [] # we can delete a protion of list by assiging empty list using slicing
@@ -53,3 +53,45 @@ animal.sort(key=str.upper)
 print(animal)
 animal.sort(key=len)
 print(animal)
+
+# Reversing a List 
+
+num = [1, 2, 3, 4, 6, 7, 8, 9, 0]
+print(num)
+# num.reverse()
+# print(num)
+# print(num)
+
+# Use reversed if don't want to change existing list
+
+num1 = list(reversed(num))
+print(num1)
+print(num)
+
+# Finding an element in a list
+
+numbers = [12,34,56,34,56,78,0,56,7686,454,564,34,464,56]
+
+results = 100 not in numbers
+print(results)
+
+numbers.index(56,3,8)
+
+# Is want to count the number of occurences of a value use count()\
+    
+numbers.count(56)
+
+# Agumented Assignment vs Simple Assignement 
+#lis *= lis2
+
+num10 = [10,20,30]
+id(num10)
+num10 = num10 +[40,50,60]
+print(num10)
+id(num10)
+
+num20 = [1, 2, 3, 4]
+id(num20)
+
+num20 += [5,6,7]
+print(id(num20))
