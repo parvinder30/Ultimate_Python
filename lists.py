@@ -29,8 +29,8 @@ l[2:5] = [100]
 print(l)    # The length of the string will expand or shink based on the values on the left side
             # But this flexibility does not exist when we provide a step in slicing. 
 l = [12, 34, 45, 12, 13, 14, 46]
-    l[2:4] = "abcdefghijkl"
-    l[2:10] = [] # we can delete a protion of list by assiging empty list using slicing
+l[2:4] = "abcdefghijkl"
+l[2:10] = [] # we can delete a protion of list by assiging empty list using slicing
 print(l)
 
 l[:] = [1,2,4,5,6]
